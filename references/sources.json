@@ -1,0 +1,34 @@
+{
+  "records": [
+    {
+      "id": "moegirl-洛琪希·米格路迪亚",
+      "source": "moegirl",
+      "title": "洛琪希·米格路迪亚",
+      "url": "https://zh.moegirl.org.cn/%E6%B4%9B%E7%90%AA%E5%B8%8C%C2%B7%E7%B1%B3%E6%A0%BC%E8%B7%AF%E8%BF%AA%E4%BA%9A",
+      "source_tier": "high",
+      "officiality": "secondary",
+      "media_type": "wiki",
+      "language": "zh",
+      "retrieved_at": "2026-06-04",
+      "status": "ok",
+      "warnings": [],
+      "content_hash": "sha256:9cdc6ef37960af8127321f1e6bd0990ca09f447bef15ae3161ebf5239d4d8521"
+    },
+    {
+      "id": "mediawiki-洛琪希",
+      "source": "mediawiki",
+      "title": null,
+      "url": null,
+      "source_tier": "high",
+      "officiality": "secondary",
+      "media_type": "wiki",
+      "retrieved_at": "2026-06-04",
+      "status": "failed",
+      "error": "adapter_not_implemented",
+      "warnings": ["mediawiki adapter is not implemented yet"]
+    }
+  ],
+  "generated_at": "2026-06-04",
+  "total": 2,
+  "failed": 1
+}

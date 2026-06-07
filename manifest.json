@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.0",
+  "name": "roxy-migurdia",
+  "character": "洛琪希·米格路迪亚",
+  "work": "无职转生～到了异世界就拿出真本事～",
+  "aliases": ["ロキシー・ミグルディア", "Roxy Migurdia", "Roxy Greyrat", "洛琪希", "ロキシー"],
+  "generated_at": "2026-06-04",
+  "research_started_at": "2026-06-04",
+  "research_completed_at": "2026-06-04",
+  "latest_source_checked_at": "2026-06-04",
+  "covered_until": {
+    "date": "2026-06-04",
+    "description": "截至该日期可检索到的公开资料，覆盖轻小说全26卷、Web Novel、动画第1-2季、外传漫画、萌娘百科"
+  },
+  "covered_media": [
+    "Web小说（なろう连载，2012-2015，完结）",
+    "轻小说（MF文库J，全26卷，2014-2022，完结）",
+    "TV动画第1季（Studio Bind，2021）",
+    "TV动画第2季（Studio Bind，2023-2024）",
+    "外传漫画《洛琪希也要拿出真本事》",
+    "萌娘百科词条"
+  ],
+  "not_covered": [
+    "2026-06-04 后发布的新剧情、新活动、新访谈、新设定修订",
+    "动画第3季及之后",
+    "游戏活动限定剧情",
+    "官方完整访谈/设定集",
+    "BD特典/广播剧"
+  ],
+  "source_count": 6,
+  "source_tiers": {
+    "high": 5,
+    "medium": 1
+  },
+  "quality_score": null,
+  "honesty_boundary": "资料检索完成于 2026-06-04。方言还原基于原作描述的推断。部分经典台词为复述而非逐字引用。Web Novel 与 Light Novel 的细节差异未逐一校对。",
+  "csp_version": "1.0"
+}

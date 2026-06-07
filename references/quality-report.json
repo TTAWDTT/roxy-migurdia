@@ -1,0 +1,55 @@
+{
+  "check_date": "2026-06-04",
+  "skill_directory": ".",
+  "result": "PASS",
+  "score": "11/11",
+  "checks": {
+    "behavior_patterns": {
+      "result": "PASS",
+      "detail": "5 behavior subsections"
+    },
+    "expression_texture": {
+      "result": "PASS",
+      "detail": "8 expression markers"
+    },
+    "contradictions": {
+      "result": "PASS",
+      "detail": "2 contradictions preserved"
+    },
+    "role_play_rules": {
+      "result": "PASS",
+      "detail": "rules:True, exit:True, 1st-person:True"
+    },
+    "behavior_examples": {
+      "result": "PASS",
+      "detail": "6 behavior examples"
+    },
+    "honesty_boundary": {
+      "result": "PASS",
+      "detail": "6 items"
+    },
+    "source_attribution": {
+      "result": "PASS",
+      "detail": "URLs:True, source section:True, sources.json:True"
+    },
+    "manifest": {
+      "result": "PASS"
+    },
+    "sources_json": {
+      "result": "PASS",
+      "detail": "records:2, missing_dates:0, blacklisted:0"
+    },
+    "research_dates": {
+      "result": "PASS",
+      "detail": "date section:True, update response:True, date:True"
+    },
+    "research_files": {
+      "result": "PASS",
+      "detail": "missing:none, media_coverage:True"
+    }
+  },
+  "warnings": [
+    "Low external source count due to network restrictions during research.",
+    "Some dialogue quotes are paraphrased from memory rather than exact verification."
+  ]
+}
